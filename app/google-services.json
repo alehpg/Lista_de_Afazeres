@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107480612377",
+    "project_id": "javafirebase-f7bec",
+    "storage_bucket": "javafirebase-f7bec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107480612377:android:5ab29861ff6cfcb9a97488",
+        "android_client_info": {
+          "package_name": "com.example.banco_de_dados_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFCwcYwnBNJiz4q5fLmihViy_92-j23G4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
